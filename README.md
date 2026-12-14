@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vikramsp08/leetcode/tree/master/0001-two-sum) |
 | [0051-n-queens](https://github.com/vikramsp08/leetcode/tree/master/0051-n-queens) |
+| [0074-search-a-2d-matrix](https://github.com/vikramsp08/leetcode/tree/master/0074-search-a-2d-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/vikramsp08/leetcode/tree/master/0051-n-queens) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/vikramsp08/leetcode/tree/master/0074-search-a-2d-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/vikramsp08/leetcode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
